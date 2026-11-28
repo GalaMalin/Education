@@ -54,7 +54,25 @@ a {
 .btn-primary:hover {
     background-color: #625e7f;
 }
-
+.btn-primary-t {
+    font-family: Roboto, 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #7b7794;
+    color: #ffffff;
+    border: none;
+    padding: 20px 40px;
+    font-size: 16px;
+    font-weight: 500;
+    border-radius: 15px;
+    margin: 15px 0px;
+    text-decoration: none;    
+    cursor: pointer;
+    transition: background-color 0.3s;  
+    width: 280px;      
+    text-align: center;
+}
+.btn-primary-t:hover {
+    background-color: #625e7f;
+}
 
 /* --- ЛОКАЛЬНОЕ ПОДКЛЮЧЕНИЕ ШРИФТА DAYONE --- */ 
 @font-face { 
@@ -63,6 +81,11 @@ a {
     font-weight: 400; font-style: normal; font-display: swap; 
 }
 
+/* Словарь: метка → цвет */
+[data-direction="evolution"] { --direction-color: #29abe2; }
+[data-direction="company"]   { --direction-color: #ff9400; }
+[data-direction="leader"]    { --direction-color: #aba5d2; }
+[data-direction="tonus"]     { --direction-color: #6bc72a; }
 
 /* --- МЕНЮ --- */
 .header {
@@ -239,7 +262,7 @@ a {
     font-size: clamp(16px, 4vw, 22px);    
     letter-spacing: 1,5px;
     font-weight: 100;            
-    padding-top: 65px;    
+    padding-top: 65px;         
 }
 .hi5 {
     display: flex;
@@ -405,14 +428,13 @@ a {
 
 /* --- Закладки-флажки --- */
 .course_trip_flag {
-    --flag-border: #333;
     width: 45%;
     display: flex;
     align-items: center;
     gap: 16px;
     padding: 10px 40px 10px 15px;
     background-color: #ffffff;    
-    border: 1px solid var(--flag-border);
+    border: 1px solid var(--direction-color);
     border-right: none;
     margin: 40px 0;        
 
@@ -424,18 +446,16 @@ a {
       calc(100% - 20px) 100%,
       0 100%
     );
-
     /* Компенсация обрезанной правой границы — рисуем её отдельно */
     position: relative;
 }
-
     /* Псевдоэлемент, имитирующий границу по правому «флажковому» краю */
 .course_trip_flag::after {
     content: "";
     position: absolute;
     inset: 0;
     pointer-events: none;
-    background: var(--flag-border);
+    background: var(--direction-color);
     clip-path: polygon(
       0 0,
       calc(100% - 20px) 0,
@@ -452,7 +472,6 @@ a {
       calc(100% - 21px) 1px
     );
 }
-
 .course_trip_flag img {
     width: 80px;
     height: 80px;
@@ -474,6 +493,7 @@ a {
     gap: 24px;    
     align-items: stretch;
     flex-wrap: wrap;
+    margin-bottom: 20px;
 }
     /* --- Карточка мероприятия --- */
 .course_trip_card {
@@ -487,6 +507,11 @@ a {
     box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
     overflow: hidden;
 }
+.course_trip_card[data-direction="evolution"] { --direction-color: #29abe2; }
+.course_trip_card[data-direction="company"]   { --direction-color: #ff9400; }
+.course_trip_card[data-direction="leader"]    { --direction-color: #aba5d2; }
+.course_trip_card[data-direction="tonus"]     { --direction-color: #6bc72a; }
+
 .course_trip_card__top {
     width: 60%;                 /* 60% ширины карточки */
     margin: 16px 0 0 0;         /* отступ сверху, левый край без отступа */
@@ -500,6 +525,13 @@ a {
     white-space: nowrap;
     overflow: hidden;
     text-overflow: ellipsis;
+    border-radius: 0;           /* линия без скруглений */
+}
+.course_trip_card__top-1 {
+    width: 60%;                 /* 60% ширины карточки */
+    margin: 0 0 0 0;         /* отступ сверху, левый край без отступа */
+    background: var(--direction-color);
+    height: 3px;
     border-radius: 0;           /* линия без скруглений */
 }
 .course_trip_card__logo {

@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Корпоративное обучение</title>
     <link rel="icon" type="image/png" href="Pic/logo_main.png">
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles.css">    
 </head>
 <body id="top">
     <header class="header">
@@ -51,7 +51,7 @@
                         <p>Образовательные мероприятия, лекции и курсы для развития профессиональных навыков, повышения личной эффективности и улучшения ментального и физического благополучия сотрудников</p>
                     </div>
                     <div class="hi5">
-                        <a href="#vect" class="btn-primary">Перейти к обучению</a>
+                        <a href="#vect" class="btn-primary-t">Перейти к обучению</a>
                     </div>
                 </div>
             </div>
@@ -66,13 +66,13 @@
                         <a href="#programmer1" class="anonce_block-item">                    
                             <div class="anonce_block-item-date"><p>11 ноября - 9 декабря</p></div>
                             <div class="anonce_block-item-line"></div>
-                            <div class="anonce_block-item-text"><p>Курс «Основы программирования» (I ступень). Знакомство с Python</p></div>                    
+                            <div class="anonce_block-item-text"><p>Онлайн-курс «Основы программирования»<br>I ступень. Знакомство с Python</p></div>                    
                         </a>
                     
                         <a href="#kp_new2026" class="anonce_block-item">                    
                             <div class="anonce_block-item-date"><p>3 декабря</p></div>
                             <div class="anonce_block-item-line"></div>
-                            <div class="anonce_block-item-text"><p>Лекция о новшествах в Системах КонсультантПлюс. ИИ-помощник</p></div>                    
+                            <div class="anonce_block-item-text"><p>Онлайн-лекция о новшествах в СПС КонсультантПлюс и ИИ-помощнике КонсультантПлюс</p></div>                    
                         </a>    
 
                         <a href="#perfect" class="anonce_block-item">
@@ -141,7 +141,7 @@
             </div>
 
             <!-- Кнопка — видна только на мобиле -->
-            <button class="btn-primary program__toggle"
+            <button class="btn-primary-t program__toggle"
                 type="button"
                 data-toggle="program-more"
                 aria-expanded="false"
@@ -165,7 +165,7 @@
                 
             </div>
             <div class="program__item">                
-                <a href="mailto:education@consultant.ru?subject=Подписка%20на%20рассылку" class="btn-primary">Подписаться на рассылку</a>                                 
+                <a href="mailto:education@consultant.ru?subject=Подписка%20на%20рассылку" class="btn-primary-t">Подписаться на рассылку</a>                                 
             </div>
             </div>
         </div>
@@ -238,7 +238,7 @@
         <div class="calendar" id="calend">
             <div class="container">
                 <h2>Календарь мероприятий</h2>                                 
-                <div class="course_trip_flag" style="--flag-border: #29abe2" id="evolution">
+                <div class="course_trip_flag" data-direction="evolution" id="evolution">
                     <img src="Pic/Logo_Evolution_ball.png" alt="">
                     <h3>КорпPRO: Развитие</h3>
                 </div>
@@ -271,7 +271,7 @@
                             <p><strong>Занятие 5.</strong> Собираем законченную программу и строим "карту местности". Объединяем изученные конструкции в одном небольшом проекте.</p>                                                    
                             <p>Начало занятий: в 18:15.</p>
                             <p>Длительность: 1 ч 45 мин., далее — ответы на вопросы.</p>
-                            <p><strong>ЗАПИСЬ ЛЕКЦИЙ НЕ ПРЕДУСМОТРЕНА!</strong></p>                            
+                            <p><strong>ВИДЕОЗАПИСЬ ЛЕКЦИЙ НЕ ПРЕДУСМОТРЕНА!</strong></p>                            
                         </template>                   
                     </article>
 
@@ -299,7 +299,7 @@
                                 <li>собирать всё это в один работающий веб-сервис.</li>
                             </ul>
                             <p>Если первая ступень отвечает на вопрос <strong>«как устроена программа?»</strong>, то вторая — <strong>«как из программы получается веб-сервис?»</strong>.</p>
-                            <p><strong>ЗАПИСЬ ЛЕКЦИЙ НЕ ПРЕДУСМОТРЕНА!</strong></p>
+                            <p><strong>ВИДЕОЗАПИСЬ ЛЕКЦИЙ НЕ ПРЕДУСМОТРЕНА!</strong></p>
                         </template>
                     </article>
                     
@@ -320,13 +320,13 @@
                             <p>Получим практические инструменты для более уверенного, понятного и убедительного взаимодействия с коллегами и руководством.</p>                            
                             <p>Начало вебинара: в 18:15.</p>                            
                             <p>Длительность: 90 мин.</p>                            
-                            <p><strong>ЗАПИСЬ МЕРОПРИЯТИЯ НЕ ПРЕДУСМОТРЕНА!</strong></p>                            
+                            <p><strong>ВИДЕОЗАПИСЬ МЕРОПРИЯТИЯ НЕ ПРЕДУСМОТРЕНА!</strong></p>                            
                         </template>
                     </article>
 
                 </div>
 
-                <div class="course_trip_flag" style="--flag-border: #ff9400" id="company">
+                <div class="course_trip_flag" data-direction="company" id="company">
                     <img src="Pic/Logo_Company_ball.png" alt="">
                     <h3>КорпPRO: Компания</h3>
                 </div>
@@ -342,7 +342,7 @@
                         <img class="course_trip_card__logo" src="Pic/edu.png" alt="О новшествах">
                         <div class="course_trip_card__body">
                             <p class="course_trip_card__eyebrow">Вебинар</p>
-                            <h3 class="course_trip_card__title">О новшествах в Системах КонсультантПлюс и ИИ-помощнике</h3>
+                            <h3 class="course_trip_card__title">О новшествах в СПС КонсультантПлюс и ИИ-помощнике КонсультантПлюс</h3>
                             <p class="course_trip_card__text"></p>
                             <p class="course_trip_card__note">3 декабря 2026 г.</p>
                             <button class="btn-primary" type="button" data-modal>Подробнее</button>
@@ -356,18 +356,18 @@
                             </ul>                                                        
                             <p>Начало вебинара: в 18:15.</p>                            
                             <p>Длительность: 50 мин.</p>                            
-                            <p><strong>ЗАПИСЬ МЕРОПРИЯТИЯ НЕ ПРЕДУСМОТРЕНА!</strong></p>                            
+                            <p><strong>ВИДЕОЗАПИСЬ МЕРОПРИЯТИЯ НЕ ПРЕДУСМОТРЕНА!</strong></p>                            
                         </template>                        
                     </article> 
-                    
+
                 </div>
 
-                <!-- <div class="course_trip_flag" style="--flag-border: #aba5d2">
+                <!-- <div class="course_trip_flag" data-direction="leader" id="leader">
                     <img src="Pic/Logo_Leader_ball.png" alt="">
                     <h3>КорпPRO: Лидерство</h3>
                 </div>   -->
 
-                <div class="course_trip_flag" style="--flag-border: #6bc72a" id="tonus">
+                <div class="course_trip_flag" data-direction="tonus" id="tonus">
                     <img src="Pic/Logo_Tonus_ball.png" alt="">
                     <h3>КорпPRO: Тонус</h3>
                 </div>
@@ -418,8 +418,10 @@
 
 <!-- Карточка Тонус О тревоге 23.12.2026 -->
                     <article class="course_trip_card" id="trevoga"                                                                   
-                        data-speaker="Татьяна Иутина — практикующий клинический психолог сети клиник МЕДСИ, стаж 15 лет.">
+                        data-speaker="Татьяна Иутина — практикующий клинический психолог сети клиник МЕДСИ, стаж 15 лет."
+                        data-direction="tonus">
                         <p class="course_trip_card__top">ЗДОРОВЬЕ</p>
+                        <div class="course_trip_card__top-1"></div>
                         <img class="course_trip_card__logo" src="Pic/trevoga.jpg" alt="Вебинар о техниках расслабления">
                         <div class="course_trip_card__body">
                             <p class="course_trip_card__eyebrow">Вебинар</p>
@@ -444,36 +446,67 @@
                     </article>
 
 <!-- Карточка Развитие Маркетинг 07-28.10.2026 -->
-                    <article class="course_trip_card" id="marketing1">
+                    <article class="course_trip_card" id="marketing1"
+                        data-speaker="Харионовская Алла — руководитель Направления исследований для целей продвижения и развития (НИЦПР) ДПП БММ-ПС, кандидат экономических наук, доцент кафедры маркетинга РЭУ им. Г.В. Плеханова и академический руководитель программы MBA «Аналитический маркетинг»"
+                        data-direction="evolution">
                         <p class="course_trip_card__top">МАРКЕТИНГ</p>
+                        <div class="course_trip_card__top-1"></div>
                         <img class="course_trip_card__logo" src="Pic/marketing_1-1.png" alt="Основы маркетинга">
                         <div class="course_trip_card__body">
                             <p class="course_trip_card__eyebrow">Онлайн-курс</p>
                             <h3 class="course_trip_card__title">Основы маркетинга</h3>
                             <p class="course_trip_card__text">Четыре встречи о том, как работает маркетинг</p>
                             <p class="course_trip_card__note">7 - 28 октября 2026 г.</p>
-                            <!-- <button class="btn-primary" type="button" data-modal>Подробнее</button> -->
+                            <button class="btn-primary" type="button" data-modal>Подробнее</button>
                         </div>
+                        <template class="card-modal-source">
+                            <p>Курс включает четыре лекции.</p>
+                            <p>На них слушатели узнают:</p>
+                            <ul>
+                                <li>зачем компании маркетинг и как он связан с бизнес-целями;</li>
+                                <li>как факторы маркетинговой среды влияют на решения;</li>
+                                <li>как настраивать инструменты маркетинга, чтобы маркетинг работал;</li>
+                                <li>почему потребители ведут себя по-разному и зачем нужна сегментация;</li>
+                                <li>как позиционирование и бренд формируют восприятие компании;</li>
+                                <li>какие задачи решают маркетинговые исследования и как выбрать подходящее.</li>
+                            </ul>
+                            <p>Начало лекций: в 18:15.</p>
+                            <p>Длительность: 1 ч 45 мин.</p>
+                        </template>
                     </article>
                     
 <!-- Карточка Компания О ДИОП 22.10.2026 -->
-                    <article class="course_trip_card" id="co_DIOP">
+                    <article class="course_trip_card" id="co_DIOP"
+                        data-speaker="Теслюк Алина - руководитель ДИОП"
+                        data-direction="company">
                         <p class="course_trip_card__top">КОМПАНИЯ</p>
+                        <div class="course_trip_card__top-1"></div>
                         <img class="course_trip_card__logo" src="Pic/DIOP_1-1.jpg" alt="О компании">
                         <div class="course_trip_card__body">
                             <p class="course_trip_card__eyebrow">Онлайн-лекция</p>
                             <h3 class="course_trip_card__title">О работе ДИОП</h3>
                             <p class="course_trip_card__text">Департамент информационно-образовательных программ</p>
                             <p class="course_trip_card__note">22 октября 2026 г.</p>
-                            <!-- <button class="btn-primary" type="button" data-modal>Подробнее</button> -->
+                            <button class="btn-primary" type="button" data-modal>Подробнее</button>
                         </div>
+                        <template class="card-modal-source">
+                            <p>На лекции вы узнаете:</p>
+                            <ul>
+                                <li>о том, как выстраивается системная работа компании с библиотеками, вузами и другими внешними партнерами;</li>
+                                <li>о социальной значимости некоммерческих проектов компании для общества, как мы формируем лояльность к нашему бренду;</li>
+                                <li>о привлечении в компанию талантов из студенческой среды, как мы помогаем им сделать первые шаги в профессиональной сфере.</li>
+                            </ul>
+                            <p>Лекция полезна всем сотрудникам компании.</p>
+                            <p>Начало лекций: в 18:15.</p>
+                            <p>Длительность: 1 ч 45 мин.</p>
+                        </template>
                     </article>                              
                 
                 </div>                
                 </div>
 
 
-                <button class="btn-primary" 
+                <button class="btn-primary-t" 
                     type="button"
                     data-toggle="panel-1"
                     aria-expanded="false"
@@ -508,7 +541,7 @@
                 </div>
                 <div class="program__item">
                     <a href="mailto:education@consultant.ru?subject=Вопрос%20по%20корпоративному%20обучению"
-                        class="btn-primary">Написать организаторам</a>
+                        class="btn-primary-t">Написать организаторам</a>
                 </div>
             </div>
         </div>
