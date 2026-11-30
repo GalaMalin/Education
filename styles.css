@@ -242,13 +242,16 @@ a {
     margin-top: 25px;    
 }
 .hi2 {
-    font-family: 'DayOne'; 
+    max-width: 95%;
+    margin-top: 20px;
+    margin-bottom: 50px;
+    /* font-family: 'DayOne'; 
     font-size: clamp(40px, 8vw, 85px);
     font-weight: 700;
     letter-spacing: 2.5px;
-    color: rgb(255, 90, 0);
+    color: #ff5a00;
     margin-top: -10px;
-    margin-bottom: 40px;
+    margin-bottom: 40px; */
 }
 .hi3 {    
     font-family: Segoe UI, sans-serif;
