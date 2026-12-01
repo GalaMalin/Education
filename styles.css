@@ -218,7 +218,7 @@ a {
 .main__content { 
     display: grid; 
     grid-template-columns: 1fr 1fr;    
-    gap: 40px;
+    gap: 90px;
     align-items: start; /* чтобы блоки не растягивались по высоте */ 
     margin-bottom: 50px;
 }
@@ -242,7 +242,7 @@ a {
     margin-top: 25px;    
 }
 .hi2 {
-    max-width: 95%;
+    max-width: 98%;
     margin-top: 20px;
     margin-bottom: 50px;
     /* font-family: 'DayOne'; 
@@ -431,7 +431,7 @@ a {
 
 /* --- Закладки-флажки --- */
 .course_trip_flag {
-    width: 45%;
+    width: 50%;
     display: flex;
     align-items: center;
     gap: 16px;
