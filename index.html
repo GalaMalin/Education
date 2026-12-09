@@ -5,7 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Корпоративное обучение</title>
     <link rel="icon" type="image/png" href="Pic/logo_main.png">
-    <link rel="stylesheet" href="styles.css">    
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body id="top">
     <header class="header">
@@ -66,16 +67,16 @@
                 <div class="anonce__content">                    
                     <h2>Ближайшие мероприятия</h2>
                     <div class="anonce_block">
-                        <!-- <a href="#programmer1" class="anonce_block-item">                    
+                        <a href="#programmer1" class="anonce_block-item">                    
                             <div class="anonce_block-item-date"><p>11 ноября - 9 декабря</p></div>
                             <div class="anonce_block-item-line"></div>
                             <div class="anonce_block-item-text"><p>Онлайн-курс «Основы программирования»<br>I ступень. Знакомство с Python</p></div>                    
-                        </a> -->                        
-                        <a href="#kp_new2026" class="anonce_block-item">                    
+                        </a>
+                        <!-- <a href="#kp_new2026" class="anonce_block-item">                    
                             <div class="anonce_block-item-date"><p>3 декабря</p></div>
                             <div class="anonce_block-item-line"></div>
                             <div class="anonce_block-item-text"><p>Онлайн-лекция о новшествах в СПС КонсультантПлюс и ИИ-помощнике КонсультантПлюс</p></div>                    
-                        </a>    
+                        </a>     -->
                         <a href="#golos_resh" class="anonce_block-item">                    
                             <div class="anonce_block-item-date"><p>7 декабря</p></div>
                             <div class="anonce_block-item-line"></div>
@@ -243,11 +244,17 @@
 
         <div class="calendar" id="calend">
             <div class="container">
-                <h2>Календарь мероприятий</h2>                                 
+                <h2>Календарь мероприятий</h2>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="calendar-p" data-direction="evolution">                  
                 <div class="course_trip_flag" data-direction="evolution" id="evolution">
                     <img src="Pic/Logo_Evolution_ball.png" alt="">
                     <h3>КорпPRO: Развитие</h3>
-                </div>
+                </div>           
+                
                 <div class="course_trip_card-row">                   
 
 <!-- Карточка Развитие Программирование 1 11.11 - 09.12.2026 -->
@@ -292,7 +299,7 @@
                             <p class="course_trip_card__eyebrow">Онлайн-курс</p>
                             <h3 class="course_trip_card__title">Основы программирования.<br> II ступень</h3>
                             <p class="course_trip_card__text">Основы создания web-сервисов</p>
-                            <p class="course_trip_card__note">Планируется в феврале 2027 г.</p>
+                            <p class="course_trip_card__note">Планируется в марте 2027 г.</p>
                             <button class="btn-primary" type="button" data-modal>Подробнее</button>
                         </div>
                         <template class="card-modal-source">
@@ -341,41 +348,20 @@
                     </article>
 
                 </div>
+            </div>        
 
+        <!-- <div class="cont-book container">
+            <div class="book-nul-small"></div>            
+            <img src="evolution.svg" alt="" class="book-svg-small">    
+        </div> -->
+
+            <div class="calendar-p" data-direction="company">                
                 <div class="course_trip_flag" data-direction="company" id="company">
                     <img src="Pic/Logo_Company_ball.png" alt="">
                     <h3>КорпPRO: Компания</h3>
                 </div>
+            
                 <div class="course_trip_card-row">      
-
-<!-- Карточка Компания О новшествах 03.12.2026 -->
-                    <article class="course_trip_card" id="kp_new2026"
-                        data-cta-status="open"
-                        data-cta-href="https://example.com/register/УНИКАЛЬНЫЙ_ID"
-                        data-cta-text="Записаться"
-                        data-speaker='Станислав Зубарев, ведущий преподаватель УМО ДИОП'
-                        data-direction="company">
-                        <p class="course_trip_card__top">О НОВШЕСТВАХ</p>
-                        <img class="course_trip_card__logo" src="Pic/edu.png" alt="О новшествах">
-                        <div class="course_trip_card__body">
-                            <p class="course_trip_card__eyebrow">Вебинар</p>
-                            <h3 class="course_trip_card__title">О новшествах в СПС КонсультантПлюс и ИИ-помощнике КонсультантПлюс</h3>
-                            <p class="course_trip_card__text"></p>
-                            <p class="course_trip_card__note">3 декабря 2026 г.</p>
-                            <button class="btn-primary" type="button" data-modal>Подробнее</button>
-                        </div>
-                        <template class="card-modal-source">
-                            <p>Лекция будет интересна и полезна всем сотрудникам Координационного Центра, даже не связанным напрямую с поддержкой и выпуском Систем КонсультантПлюс. СПС КонсультантПлюс постоянно развиваются, выпускаются новые продукты и сервисы, вводятся новые полезные свойства. И сотрудникам компании важно знать, какие выходят обновления, и лучше понимать возможности продуктов нашей компании.</p>
-                            <p>На лекции вы узнаете:</p>
-                            <ul>
-                                <li>какие новшества, полезные функции и новые продукты, были введены в СПС за прошедший год;</li>
-                                <li>как работает ИИ-помощник КонсультантПлюс, как с его помощью быстро получать ответы на профессиональные вопросы, анализировать правовые проблемы и судебную практику, проверять договоры на риски. В чем его отличия и какие преимущества по сравнению с общими нейросетями.</li>
-                            </ul>                                                        
-                            <p>Начало вебинара: в 18:15.</p>                            
-                            <p>Длительность: 50 мин.</p>                            
-                            <p><strong>ВИДЕОЗАПИСЬ МЕРОПРИЯТИЯ НЕ ПРЕДУСМОТРЕНА!</strong></p>                            
-                        </template>                        
-                    </article> 
 
 <!-- Карточка Компания БПиТ-АМ план -->
                     <article class="course_trip_card" id="BPiT-AM"                        
@@ -418,16 +404,24 @@
                     </article>
 
                 </div>
+            </div>
 
                 <!-- <div class="course_trip_flag" data-direction="leader" id="leader">
                     <img src="Pic/Logo_Leader_ball.png" alt="">
                     <h3>КорпPRO: Лидерство</h3>
                 </div>   -->
 
+        <!-- <div class="cont-book container">
+            <div class="book-nul-small"></div>            
+            <img src="company_01.svg" alt="" class="book-svg-small">    
+        </div> -->
+
+            <div class="calendar-p" data-direction="tonus">           
                 <div class="course_trip_flag" data-direction="tonus" id="tonus">
                     <img src="Pic/Logo_Tonus_ball.png" alt="">
                     <h3>КорпPRO: Тонус</h3>
                 </div>
+            
                 <div class="course_trip_card-row">    
 
 <!-- Карточка Тонус о прокрастинации 14.12.2026 -->
@@ -500,15 +494,20 @@
                         </template>                        
                     </article>                    
 
-
                 </div>
-            </div>            
-        </div>    
+            </div>
+
+            <div class="cont-book container">
+                <div class="book-nul-small"></div>            
+                <img src="relax02.svg" alt="" class="book-svg-small">    
+            </div>
+        </div>            
+    
         
         <div class="block-line"></div>
 
-
-        <div class="calendar">
+        
+        <div class="calendar-b">
             <div class="container">
                 <h2>Прошедшие мероприятия</h2>
                 
@@ -517,6 +516,32 @@
 
 <!-- Добавляем карточки прошедших мероприятий сюда -->                    
 
+<!-- Карточка Компания О новшествах 03.12.2026 -->
+                    <article class="course_trip_card" id="kp_new2026"                        
+                        data-speaker='Станислав Зубарев, ведущий преподаватель УМО ДИОП'                        
+                        data-direction="company">                        
+                        <p class="course_trip_card__top">О НОВШЕСТВАХ</p>
+                        <div class="course_trip_card__top-1"></div>
+                        <img class="course_trip_card__logo" src="Pic/edu.png" alt="О новшествах">
+                        <div class="course_trip_card__body">
+                            <p class="course_trip_card__eyebrow">Вебинар</p>
+                            <h3 class="course_trip_card__title">О новшествах в СПС КонсультантПлюс и ИИ-помощнике КонсультантПлюс</h3>
+                            <p class="course_trip_card__text"></p>
+                            <p class="course_trip_card__note">3 декабря 2026 г.</p>
+                            <button class="btn-primary" type="button" data-direction="universal" data-modal>Подробнее</button>
+                        </div>
+                        <template class="card-modal-source">
+                            <p>Лекция будет интересна и полезна всем сотрудникам Координационного Центра, даже не связанным напрямую с поддержкой и выпуском Систем КонсультантПлюс. СПС КонсультантПлюс постоянно развиваются, выпускаются новые продукты и сервисы, вводятся новые полезные свойства. И сотрудникам компании важно знать, какие выходят обновления, и лучше понимать возможности продуктов нашей компании.</p>
+                            <p>На лекции вы узнаете:</p>
+                            <ul>
+                                <li>какие новшества, полезные функции и новые продукты, были введены в СПС за прошедший год;</li>
+                                <li>как работает ИИ-помощник КонсультантПлюс, как с его помощью быстро получать ответы на профессиональные вопросы, анализировать правовые проблемы и судебную практику, проверять договоры на риски. В чем его отличия и какие преимущества по сравнению с общими нейросетями.</li>
+                            </ul>                                                        
+                            <p>Начало вебинара: в 18:15.</p>                            
+                            <p>Длительность: 50 мин.</p>                            
+                            <!-- <p><strong>ВИДЕОЗАПИСЬ МЕРОПРИЯТИЯ НЕ ПРЕДУСМОТРЕНА!</strong></p>-->
+                        </template>                        
+                    </article> 
 
 <!-- Карточка Тонус О тревоге 23.12.2026 -->
                     <article class="course_trip_card" id="trevoga"                                                                   
@@ -530,7 +555,7 @@
                             <h3 class="course_trip_card__title">Техники расслабления для снижения тревоги</h3>
                             <p class="course_trip_card__text">Эффективные способы расслабления, которые можно применять в любое время, в любом месте</p>
                             <p class="course_trip_card__note">23 ноября 2026 г.</p>
-                            <button class="btn-primary" type="button" data-modal>Подробнее</button>
+                            <button class="btn-primary" type="button" data-direction="universal" data-modal>Подробнее</button>
                         </div>                       
                         <template class="card-modal-source">
                             <p>На вебинаре вы узнаете о простых и эффективных способах расслабления, которые можно выполнять, не покидая рабочего места, дома или в транспорте.</p>
@@ -559,7 +584,7 @@
                             <h3 class="course_trip_card__title">Основы маркетинга</h3>
                             <p class="course_trip_card__text">Четыре встречи о том, как работает маркетинг</p>
                             <p class="course_trip_card__note">7 - 28 октября 2026 г.</p>
-                            <button class="btn-primary" type="button" data-modal>Подробнее</button>
+                            <button class="btn-primary" type="button" data-direction="universal" data-modal>Подробнее</button>
                         </div>
                         <template class="card-modal-source">
                             <p>Курс включает четыре лекции.</p>
@@ -589,7 +614,7 @@
                             <h3 class="course_trip_card__title">О работе ДИОП</h3>
                             <p class="course_trip_card__text">Департамент информационно-образовательных программ</p>
                             <p class="course_trip_card__note">22 октября 2026 г.</p>
-                            <button class="btn-primary" type="button" data-modal>Подробнее</button>
+                            <button class="btn-primary" type="button" data-direction="universal" data-modal>Подробнее</button>
                         </div>
                         <template class="card-modal-source">
                             <p>На лекции вы узнаете:</p>

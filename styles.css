@@ -21,10 +21,10 @@ body {
     padding: 0 20px;
     height: 100%;    
 }
-h2 {
-    font-size: clamp(22px, 5vw, 38px);
+h2 {        
+    font-size: clamp(22px, 5vw, 48px);
     font-weight: 700;
-    color: #454353;
+    color: #7b7794;
     padding: 40px 0px;
 }
 .block-line {
@@ -38,8 +38,9 @@ a {
 }
 /* --- Кнопка стандартная --- */
 .btn-primary {
-    font-family: Roboto, 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
-    background-color: #7b7794;
+    font-family: Roboto, 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;    
+    background-color: var(--direction-color);
+    /* background-color: #7b7794; */
     color: #ffffff;
     border: none;
     padding: 20px 45px;
@@ -49,10 +50,10 @@ a {
     margin: 15px 0px;
     text-decoration: none;    
     cursor: pointer;
-    transition: background-color 0.3s;        
+    transition: background-color 0.3s;         
 }
 .btn-primary:hover {
-    background-color: #625e7f;
+    background-color: color-mix(in srgb, var(--direction-color) 90%, black);
 }
 .btn-primary-t {
     font-family: Roboto, 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
@@ -86,6 +87,7 @@ a {
 [data-direction="company"]   { --direction-color: #ff9400; }
 [data-direction="leader"]    { --direction-color: #aba5d2; }
 [data-direction="tonus"]     { --direction-color: #6bc72a; }
+[data-direction="universal"] { --direction-color: #7b7794; }
 
 /* --- МЕНЮ --- */
 .header {
@@ -278,7 +280,7 @@ a {
 /* --- Линия переливающаяся--- */
 .shimmer-block {
   width: 100%;
-  height: 5px;
+  height: 10px;
   background: linear-gradient(
     90deg,
     #29abe2, /* blue */
@@ -369,7 +371,8 @@ a {
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1); /* Мягкая тень */
     overflow: hidden; /* Важно для обрезки углов картинки */
     width: 100%; 
-    margin: 40px auto;  
+    margin-top: 0;
+    margin-bottom: 40px;  
 }
 
 /* --- Карточки направлений вариант 1 картинка справа --- */
@@ -418,28 +421,54 @@ a {
 .cont-book {
     display: flex;
     width: 100%;
+    margin-top: 10px;
     }
 .book-nul {width: 60%;}
 .book-svg {width: 40%;}
+.book-nul-small {width: 80%;}
+.book-svg-small {width: 20%;}
 
 
 /* --- КАЛЕНДАРЬ (КАРТОЧКИ) МЕРОПРИЯТИЙ --- */
+
+
 .calendar {
-    background-color: rgb(242, 243, 243);
+    /* background-color: rgb(242, 243, 243); */
+    background-color: #ffffff;
     padding-bottom: 20px;
 }
 
+.calendar-b {
+    background-color: rgb(242, 243, 243);    
+    padding-bottom: 20px;
+}
+
+.calendar-p {
+    /* border: 1px solid var(--direction-color);     */
+    background-color: color-mix(in srgb, var(--direction-color) 70%, white);
+    border-radius: 15px;
+    padding: 10px;
+    margin-top: 0;
+    margin-bottom: 40px;
+}
+
+.calendar-color {
+    background-color: var(--direction-color);
+    padding: 10px 0;
+}
+
+
 /* --- Закладки-флажки --- */
 .course_trip_flag {
-    width: 50%;
+    width: 38%;
     display: flex;
     align-items: center;
     gap: 16px;
     padding: 10px 40px 10px 15px;
     background-color: #ffffff;    
-    border: 1px solid var(--direction-color);
+    /* border: 1px solid var(--direction-color); */
     border-right: none;
-    margin: 40px 0;        
+    margin: 40px -9px;        
 
     /* Форма флажка: правый край с вырезом-уголком */
     clip-path: polygon(
@@ -453,7 +482,7 @@ a {
     position: relative;
 }
     /* Псевдоэлемент, имитирующий границу по правому «флажковому» краю */
-.course_trip_flag::after {
+/* .course_trip_flag::after {
     content: "";
     position: absolute;
     inset: 0;
@@ -474,7 +503,7 @@ a {
       calc(100% - 1px) 50%,
       calc(100% - 21px) 1px
     );
-}
+} */
 .course_trip_flag img {
     width: 80px;
     height: 80px;
@@ -496,7 +525,7 @@ a {
     gap: 24px;    
     align-items: stretch;
     flex-wrap: wrap;
-    margin-bottom: 20px;
+    margin: 20px 0;
 }
     /* --- Карточка мероприятия --- */
 .course_trip_card {
